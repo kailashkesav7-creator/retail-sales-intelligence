@@ -1,0 +1,19 @@
+# secrets - never commit
+.env
+.env.*
+.streamlit/secrets.toml
+
+# runtime data (created on first run); data/processed IS tracked, it is the demo dataset
+data/raw/
+data/*.db
+*.sqlite3
+
+# environments, caches, editor files
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
